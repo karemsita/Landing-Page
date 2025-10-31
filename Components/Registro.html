@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Café de tus Ojos — Registro</title>
+  <link rel="stylesheet" href="../Styles/Registro.css" />
+</head>
+<body class="modal-open">
+  <div class="overlay">
+    <section class="modal">
+      <header class="modal__header">
+        <img class="brand" src="../img/Logo.png" alt="El Café de tus Ojos" />
+        <h1 class="modal__title">REGISTRARME</h1>
+      </header>
+
+      <form class="form" autocomplete="off">
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="name">Nombre Completo</label>
+            <input id="name" type="text" placeholder="..." />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Correo electrónico</label>
+          <input id="email" type="email"
+                 placeholder="...@gmail.com" />
+        </div>
+
+        <div class="field">
+          <label for="password">Contraseña</label>
+          <input id="password" type="password" placeholder="********" />
+        </div>
+
+        <div class="actions">
+          <button class="btn btn--primary" type="button">Enviar</button>
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" />
+          <span>
+            He leído y acepto el 
+            <a href="../Components/AvisoPriv.html" class="link" target="_blank" rel="noopener noreferrer">
+              Aviso de Privacidad
+            </a>
+          </span>
+        </label>
+      </form>
+    </section>
+  </div>
+</body>
+</html>
